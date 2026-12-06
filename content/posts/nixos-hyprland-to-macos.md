@@ -137,7 +137,7 @@ A smaller one, in the same family: Hyper includes Option, and Firefox enters Tro
 
 ## Where it still falls short
 
-The Mac still isn't as smooth as Linux. Focus-follows-mouse, which I turned on in OmniWM, behaves a bit weird.
+The Mac still isn't as smooth as Linux. Focus-follows-mouse, which I turned on in OmniWM, behaves a bit weird. Swiping right with it on can lead me right back, because the pointer lands on a large window from the previous view. Focus snaps to that window, and I end up where I started.
 
 <!-- TODO(noam): if you want, spell out the focus-follows-mouse weirdness, and any other daily friction (manual TCC prompts, tools still gated off darwin, the OmniShell bar not being in the flake). -->
 
